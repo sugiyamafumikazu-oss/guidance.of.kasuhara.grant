@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>カスタマーハラスメント対策 奨励金活用説明スライド</title>
+  <!-- Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6.4.0 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- reveal.js -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/none.min.css" id="theme">
+  <!-- Custom CSS -->
+  <style>
+    /* 
+      【注意・免責事項】
+      ※ 本スライドに記載されている日程、件数、要件、金額等は「令和8年度 第1回」募集要項を前提とした想定値（プレースホルダ）です。
+      ※ 配布・発表前に必ず東京都の公式サイト（tokyo-cusharaboushi.jp）またはJグランツの最新要項をご確認の上、実数値を更新してください。
+    */
+
+    /* CSS変数定義 */
+    :root {
+      --color-navy-dark: #16263F;
+      --color-navy-mid: #1E3354;
+      --color-navy-light: #26405F;
+      --color-teal: #2E8B8B;
+      --color-teal-light: #E4F0F0;
+      --color-gold: #C97E1F;
+      --color-gold-light: #FBF0DD;
+      --color-ink: #1F2A37;
+      --color-gray: #5B6B7E;
+      --color-bg-light: #F5F7FA;
+      --color-border: #DCE3EC;
+      --color-white: #FFFFFF;
+    }
+
+    /* 全体とフォント設定 */
+    .reveal {
+      font-family: 'Noto Sans JP', sans-serif !important;
+      color: var(--color-ink);
+    }
+    .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal h5, .reveal h6 {
+      font-family: 'Noto Sans JP', sans-serif !important;
+      color: var(--color-navy-dark);
+      text-transform: none;
+    }
+    
+    /* reveal.jsスライド内部での要素配置調整 */
+    .reveal .slides section {
+      padding: 0;
+      height: 100%;
+      box-sizing: border-box;
+    }
+
+    .slide-wrapper {
+      display: flex;
+      flex-direction: column;
+      height: 720px; /* 16:9 (1280x720) ベース */
+      width: 1280px;
+      box-sizing: border-box;
+      padding: 50px 60px;
+      text-align: left;
+    }
+
+    /* スライド種別ごとのスタイル */
+    .bg-dark {
+      background-color: var(--color-navy-dark);
+      color: var(--color-white);
+    }
+    .bg-light {
+      background-color: var(--color-bg-light);
+      color: var(--color-ink);
+    }
+
+    /* キッカー・タイトル・リード */
+    .kicker {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      margin-bottom: 8px;
+    }
+    .bg-light .kicker {
+      color: var(--color-teal);
+    }
+    .bg-dark .kicker {
+      color: var(--color-gold);
+    }
+
+    .slide-title {
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0 0 16px 0;
+    }
+    .bg-dark .slide-title {
+      color: var(--color-white);
+    }
+
+    .lead-text {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--color-gray);
+      margin: 0 0 24px 0;
+    }
+    .bg-dark .lead-text {
+      color: #A2B4C9;
+    }
+
+    /* フッター */
+    .slide-footer {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--color-gray);
+    }
+    .bg-dark .slide-footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      color: #8A9EB5;
+    }
+    
+    /* カードの基本設定 */
+    .card {
+      background-color: var(--color-white);
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(22, 38, 63, 0.04);
+      padding: 20px;
+      box-sizing: border-box;
+      position: relative;
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--color-navy-dark);
+    }
+    .card-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--color-gray);
+      margin: 0;
+    }
+
+    /* 丸バッジアイコン */
+    .icon-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+    .badge-teal {
+      background-color: var(--color-teal);
+    }
+    .badge-gold {
+      background-color: var(--color-gold);
+    }
+    .badge-navy {
+      background-color: var(--color-navy-dark);
+    }
+    
+    /* 各種グリッド定義 */
+    .grid-3col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .grid-6card {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    /* スライド1特有 */
+    .cover-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+    .cover-title {
+      font-size: 52px;
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 24px;
+    }
+    .highlight-gold {
+      color: var(--color-gold);
+    }
+    .cover-sub {
+      font-size: 20px;
+      color: #A2B4C9;
+      margin-bottom: 40px;
+    }
+    .chip-container {
+      display: flex;
+      gap: 16px;
+      margin-bottom: auto;
+    }
+    .chip {
+      background-color: var(--color-navy-mid);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 30px;
+      padding: 10px 24px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--color-white);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    /* スライド2特有 */
+    .closing-phrase {
+      font-style: italic;
+      color: var(--color-teal);
+      font-weight: 700;
+      font-size: 16px;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    /* スライド3特有 */
+    .overview-left {
+      background-color: var(--color-navy-mid);
+      border-radius: 16px;
+      padding: 30px;
+      color: var(--color-white);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+    .overview-right {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .overview-r-card {
+      display: flex;
+      align-items: center;
+      background-color: var(--color-teal-light);
+      border-radius: 12px;
+      padding: 12px 20px;
+      gap: 16px;
+    }
+    .overview-r-card .icon-badge {
+      margin-bottom: 0;
+      flex-shrink: 0;
+    }
+    .overview-r-info {
+      display: flex;
+      flex-direction: column;
+    }
+    .overview-r-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--color-navy-dark);
+      margin-bottom: 2px;
+    }
+    .overview-r-desc {
+      font-size: 12px;
+      color: var(--color-gray);
+    }
+
+    /* スライド5特有 */
+    .badge-number {
+      position: absolute;
+      top: -15px;
+      left: 20px;
+      background-color: var(--color-teal);
+      color: var(--color-white);
+      font-size: 14px;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+    .card-highlight-gold {
+      background-color: var(--color-gold-light);
+      box-shadow: 0 6px 18px rgba(201, 126, 31, 0.08);
+    }
+    .card-highlight-gold .badge-number {
+      background-color: var(--color-gold);
+    }
+
+    /* スライド6特有 */
+    .card-dark {
+      background-color: var(--color-navy-mid);
+      color: var(--color-white);
+      box-shadow: 0 6px 18px rgba(22, 38, 63, 0.15);
+    }
+    .card-dark .card-title {
+      color: var(--color-white);
+    }
+    .card-dark .card-text {
+      color: #A2B4C9;
+    }
+    .recommend-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background-color: var(--color-gold);
+      color: var(--color-white);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    /* スライド7特有 */
+    .navy-mid-card {
+      background-color: var(--color-navy-mid);
+      border-radius: 12px;
+      padding: 20px;
+      box-sizing: border-box;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .navy-mid-card .card-title {
+      color: var(--color-white);
+    }
+    .navy-mid-card .card-text {
+      color: #A2B4C9;
+    }
+    .warning-strip-gold {
+      background-color: var(--color-gold);
+      color: var(--color-white);
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* スライド8特有 */
+    .step-flow {
+      display: flex;
+      align-items: stretch;
+      gap: 12px;
+      margin-bottom: auto;
+    }
+    .step-card {
+      flex: 1;
+      background-color: var(--color-white);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 4px 12px rgba(22,38,63,0.04);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      position: relative;
+    }
+    .step-arrow {
+      display: flex;
+      align-items: center;
+      font-size: 24px;
+      color: var(--color-border);
+      font-weight: 700;
+    }
+    .step-num {
+      font-size: 11px;
+      font-weight: 900;
+      color: var(--color-teal);
+      margin-bottom: 8px;
+      letter-spacing: 0.05em;
+    }
+    .step-card.step-highlight .step-num {
+      color: var(--color-gold);
+    }
+    .step-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--color-navy-dark);
+    }
+    .step-date {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-ink);
+      margin-bottom: 6px;
+    }
+    .step-desc {
+      font-size: 11px;
+      line-height: 1.4;
+      color: var(--color-gray);
+    }
+    .warning-strip-gold-light {
+      background-color: var(--color-gold-light);
+      border: 1px solid rgba(201, 126, 31, 0.2);
+      color: var(--color-navy-dark);
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    /* スライド10特有 */
+    .price-top-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .price-card {
+      border-radius: 12px;
+      padding: 24px;
+      box-sizing: border-box;
+      display: flex;
+      gap: 16px;
+    }
+    .price-card-gold {
+      background-color: var(--color-gold-light);
+      border: 1px solid rgba(201, 126, 31, 0.15);
+    }
+    .price-card-teal {
+      background-color: var(--color-teal-light);
+      border: 1px solid rgba(46, 139, 139, 0.15);
+    }
+    .price-card-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .price-card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--color-navy-dark);
+      margin-bottom: 6px;
+    }
+    .price-card-amount {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--color-navy-dark);
+      margin-bottom: 6px;
+    }
+    .price-card-amount span {
+      font-size: 38px;
+      color: var(--color-gold);
+    }
+    .price-card-teal .price-card-amount span {
+      color: var(--color-teal);
+    }
+    .price-card-sub {
+      font-size: 12px;
+      color: var(--color-gray);
+    }
+    .sim-strip {
+      background-color: var(--color-navy-mid);
+      border-radius: 12px;
+      padding: 20px 24px;
+      color: var(--color-white);
+    }
+    .sim-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #A2B4C9;
+    }
+    .sim-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .sim-block {
+      background-color: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      padding: 8px 16px;
+      text-align: center;
+      flex: 1;
+    }
+    .sim-block-highlight {
+      background-color: rgba(201, 126, 31, 0.15);
+      border: 1px solid rgba(201, 126, 31, 0.3);
+    }
+    .sim-label {
+      font-size: 11px;
+      color: #A2B4C9;
+      margin-bottom: 4px;
+    }
+    .sim-value {
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .sim-block-highlight .sim-value {
+      font-size: 24px;
+      color: var(--color-gold);
+      font-weight: 900;
+    }
+    .sim-operator {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--color-teal);
+      padding: 0 5px;
+    }
+
+    /* スライド11特有 */
+    .cta-card {
+      background-color: var(--color-white);
+      border-radius: 12px;
+      padding: 30px;
+      color: var(--color-ink);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      margin-bottom: auto;
+    }
+    .cta-office {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--color-navy-dark);
+      margin-bottom: 4px;
+    }
+    .cta-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--color-navy-light);
+      margin-bottom: 16px;
+    }
+    .cta-divider {
+      height: 1px;
+      background-color: var(--color-border);
+      margin: 16px 0;
+    }
+    .cta-contact-flex {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+    .cta-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--color-ink);
+    }
+    .cta-contact-item i {
+      color: var(--color-teal);
+    }
+
+    /* PDF印刷用スタイル */
+    @media print {
+      .reveal .slides section {
+        height: 100% !important;
+        page-break-after: always !important;
+      }
+      .slide-wrapper {
+        box-shadow: none !important;
+        border: none !important;
+      }
+      /* 背景色を印刷でも強制表示させる */
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      
+      <!-- スライド1：表紙（ダーク） -->
+      <section data-background-color="#16263F">
+        <div class="slide-wrapper bg-dark">
+          <div class="cover-top">
+            <div class="icon-badge badge-gold" style="margin-bottom:0; width:36px; height:36px; font-size:16px;">
+              <i class="fa-solid fa-shield"></i>
+            </div>
+            <span style="font-size: 14px; font-weight: 700; letter-spacing: 0.05em;">東京都の奨励金活用支援 ／ 社会保険労務士法人キャリアデザイン</span>
+          </div>
+          <h1 class="cover-title" style="margin: 0 0 20px 0;">
+            カスタマーハラスメント対策で<br>
+            奨励金 <span class="highlight-gold" style="font-size: 64px;">40万円</span> を活用
+          </h1>
+          <div class="cover-sub">
+            東京都「カスタマーハラスメント防止対策推進事業 企業向け奨励金」（令和8年度）
+          </div>
+          <div class="chip-container">
+            <div class="chip">
+              <i class="fa-solid fa-circle-check" style="color: var(--color-gold);"></i> 定額 40万円
+            </div>
+            <div class="chip">
+              <i class="fa-solid fa-circle-check" style="color: var(--color-gold);"></i> 都内の中小企業等が対象
+            </div>
+            <div class="chip">
+              <i class="fa-solid fa-circle-check" style="color: var(--color-gold);"></i> 申請書類づくりから提出まで伴走
+            </div>
+          </div>
+          <div class="slide-footer">
+            <div>社会保険労務士法人キャリアデザイン ／ 行政書士キャリア法務事務所</div>
+            <div>TEL 055-960-9323</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド2：なぜ今カスハラ対策か（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">なぜ今、カスハラ対策なのか</div>
+            <h2 class="slide-title">「対策する企業」が支援される時代に</h2>
+            <div class="lead-text">
+              東京都では全国初のカスタマーハラスメント防止条例が施行され、事業者には従業員を守る取組が求められています。本奨励金は、その対策を整えた企業を後押しする制度です。
+            </div>
+          </div>
+          <div class="grid-3col">
+            <div class="card">
+              <div class="icon-badge badge-teal">
+                <i class="fa-solid fa-balance-scale"></i>
+              </div>
+              <h3 class="card-title">条例で対策が責務に</h3>
+              <p class="card-text">東京都の防止条例により、事業者はカスハラ防止の体制づくりが求められています。</p>
+            </div>
+            <div class="card">
+              <div class="icon-badge badge-teal">
+                <i class="fa-solid fa-user-shield"></i>
+              </div>
+              <h3 class="card-title">従業員を守る</h3>
+              <p class="card-text">悪質なクレームから現場のスタッフを守ることが、離職防止と職場の安心につながります。</p>
+            </div>
+            <div class="card" style="background-color: var(--color-gold-light);">
+              <div class="icon-badge badge-gold">
+                <i class="fa-solid fa-medal"></i>
+              </div>
+              <h3 class="card-title" style="color: var(--color-gold);">整備で奨励金40万円</h3>
+              <p class="card-text">マニュアル整備などの取組を行った企業に、定額40万円が支給されます。</p>
+            </div>
+          </div>
+          <div class="closing-phrase">
+            カスハラ対策は「コスト」ではなく、奨励金で前進できる「投資」です。
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド3：制度概要（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">制度の概要</div>
+            <h2 class="slide-title">この奨励金で受け取れるもの</h2>
+          </div>
+          <div class="grid-2col" style="margin-bottom: auto;">
+            <div class="overview-left">
+              <div style="font-size: 14px; font-weight: 700; color: #A2B4C9; margin-bottom: 5px;">支給額</div>
+              <div style="font-size: 48px; font-weight: 900; line-height: 1; margin-bottom: 12px;">定額 <span style="color: var(--color-gold); font-size: 56px;">40万円</span></div>
+              <div style="font-size: 13px; color: #A2B4C9; margin-bottom: 20px;">使途は問われません</div>
+              <div style="height: 1px; background-color: rgba(255, 255, 255, 0.15); margin-bottom: 20px;"></div>
+              <ul style="font-size: 12px; line-height: 1.8; padding-left: 20px; margin: 0; color: #E2E8F0;">
+                <li>1事業者につき1回限り</li>
+                <li>令和7年度に受給済みの場合は対象外</li>
+              </ul>
+            </div>
+            <div class="overview-right">
+              <div class="overview-r-card">
+                <div class="icon-badge badge-teal">
+                  <i class="fa-solid fa-building"></i>
+                </div>
+                <div class="overview-r-info">
+                  <span class="overview-r-title">対象</span>
+                  <span class="overview-r-desc">都内で事業を営む中小企業等・個人事業主（常時雇用300人以下）</span>
+                </div>
+              </div>
+              <div class="overview-r-card">
+                <div class="icon-badge badge-teal">
+                  <i class="fa-solid fa-laptop"></i>
+                </div>
+                <div class="overview-r-info">
+                  <span class="overview-r-title">申請方法</span>
+                  <span class="overview-r-desc">国の電子申請システム「Jグランツ」のみ（来所・郵送は不可）</span>
+                </div>
+              </div>
+              <div class="overview-r-card">
+                <div class="icon-badge badge-teal">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <div class="overview-r-info">
+                  <span class="overview-r-title">必須アカウント</span>
+                  <span class="overview-r-desc">GビズIDプライム（発行に時間がかかるため早めの取得を）</span>
+                </div>
+              </div>
+              <div class="overview-r-card">
+                <div class="icon-badge badge-teal">
+                  <i class="fa-solid fa-hourglass-half"></i>
+                </div>
+                <div class="overview-r-info">
+                  <span class="overview-r-title">審査期間</span>
+                  <span class="overview-r-desc">申請から支給決定まで6か月程度。決定後に請求して入金</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド4：対象となる企業（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">要件の確認</div>
+            <h2 class="slide-title">まずは要件を確認しましょう</h2>
+            <div class="lead-text" style="margin-bottom: 16px;">
+              下記をすべて満たす都内の中小企業等が対象です（主な要件を抜粋）。
+            </div>
+          </div>
+          <div class="grid-6card" style="margin-bottom: 10px;">
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-users"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">従業員300人以下</h3>
+              <p class="card-text" style="font-size: 11px;">常時雇用する従業員が300人以下の中小企業等・個人事業主</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-calendar-check"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">都内で1年以上</h3>
+              <p class="card-text" style="font-size: 11px;">都内の事業所で継続して1年以上、実質的に事業を営んでいる</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">都内に拠点</h3>
+              <p class="card-text" style="font-size: 11px;">都内に本店登記または支店等の事業所がある（個人は開業届提出済み）</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-receipt"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">税の滞納なし</h3>
+              <p class="card-text" style="font-size: 11px;">各種税金の滞納がない（直近12か月分の納税を確認）</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-gavel"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">重大な法令違反なし</h3>
+              <p class="card-text" style="font-size: 11px;">過去5年間に重大な法令違反等がなく、労働関係法令を遵守</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-circle-xmark"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">未受給</h3>
+              <p class="card-text" style="font-size: 11px;">本奨励金（令和7年度含む）を受給・受給予定でないこと</p>
+            </div>
+          </div>
+          <div style="font-size: 11px; color: var(--color-gray); margin-bottom: auto;">
+            ※ 性風俗関連特殊営業等は対象外。詳細な要件は個別に確認します。
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド5：申請に必要な「3点セット」（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">受給のための要件</div>
+            <h2 class="slide-title">申請に必要な「3点セット」</h2>
+            <div class="lead-text">
+              この3つを「事前エントリーまでに」すべて実施していることが条件です。
+            </div>
+          </div>
+          <div class="grid-3col" style="margin-bottom: auto; padding-top: 20px;">
+            <div class="card">
+              <span class="badge-number">①</span>
+              <div class="icon-badge badge-teal">
+                <i class="fa-solid fa-book"></i>
+              </div>
+              <h3 class="card-title">カスハラ対策マニュアル</h3>
+              <p class="card-text">目的・定義・基本方針・対応フロー・社内体制・企業間取引など必須項目（ア〜キ）を網羅して作成し、社内に周知。</p>
+            </div>
+            <div class="card">
+              <span class="badge-number">②</span>
+              <div class="icon-badge badge-teal">
+                <i class="fa-solid fa-bullhorn"></i>
+              </div>
+              <h3 class="card-title">基本方針の社内外周知</h3>
+              <p class="card-text">マニュアル内で定めた基本方針を、社内と社外の両方に周知（店頭掲示・HP掲載など、企業名が分かる形で）。</p>
+            </div>
+            <div class="card card-highlight-gold">
+              <span class="badge-number">③</span>
+              <div class="icon-badge badge-gold">
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <h3 class="card-title" style="color: var(--color-gold);">実践的な取組（①〜③）</h3>
+              <p class="card-text">①録音・録画環境 ②AIシステム導入 ③外部人材の活用 のいずれか1つを実施。次ページで詳しく解説。</p>
+            </div>
+          </div>
+          <div style="font-size: 11px; color: var(--color-gray); margin-bottom: 10px;">
+            ※ 各取組は令和7年4月1日以降、事前エントリーまでに完了したものが対象です。
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド6：実践的な取組①②③（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">3点セットの③</div>
+            <h2 class="slide-title">実践的な取組は①〜③から1つ</h2>
+          </div>
+          <div class="grid-3col" style="margin-top: 10px; margin-bottom: 20px;">
+            <div class="card">
+              <div class="icon-badge badge-teal">
+                <i class="fa-solid fa-video"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 15px;">① 録音・録画環境の整備</h3>
+              <p class="card-text" style="font-size: 11px;">カスハラ対策用の録音・録画機器を新規に購入またはリース（6か月以上）。運用ルールを定め、社外に周知。<br><span style="font-size: 10px; color:#A54B4B;">（注：汎用PC・スマホ等や買替は対象外）</span></p>
+            </div>
+            <div class="card">
+              <div class="icon-badge badge-teal">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 15px;">② AIシステム等の導入</h3>
+              <p class="card-text" style="font-size: 11px;">カスハラ対策に資するAIシステム等を新規契約（6か月以上）。運用ルールを定め、社内に周知。<br><span style="font-size: 10px; color:#A54B4B;">（注：汎用生成AI単体・更新は対象外）</span></p>
+            </div>
+            <div class="card card-dark">
+              <span class="recommend-badge">おすすめ</span>
+              <div class="icon-badge badge-gold">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 15px;">③ 外部人材の活用</h3>
+              <p class="card-text" style="font-size: 11px; color:#B2C4D9;">弁護士・社会保険労務士など専門家を新たに活用。相談対応の継続契約・研修・警備契約のいずれか。<br><span style="font-size: 10px; color:var(--color-gold-light);">（注：社会保険労務士は対象専門家に明記）</span></p>
+            </div>
+          </div>
+          <div style="font-size: 16px; font-weight: 700; text-align: center; color: var(--color-navy-dark); margin-bottom: auto;">
+            当事務所は③の「外部人材（社会保険労務士）」としてご支援できます。
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド7：おすすめルート ③-ア（ダーク背景） -->
+      <section data-background-color="#16263F">
+        <div class="slide-wrapper bg-dark">
+          <div>
+            <div class="kicker">いちばん取り組みやすい選択</div>
+            <h2 class="slide-title">社会保険労務士との相談契約で完結</h2>
+            <div class="lead-text">
+              取組③-ア「相談対応の継続契約」なら、機器購入やシステム導入は不要。当事務所との相談契約で要件を満たせます。
+            </div>
+          </div>
+          <div class="grid-2col">
+            <div class="navy-mid-card">
+              <div class="icon-badge badge-gold" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 10px;">
+                <i class="fa-solid fa-ban"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 15px; margin-bottom: 4px;">設備投資が不要</h3>
+              <p class="card-text" style="font-size: 11px;">録音機器やAIシステムを買わずに、相談体制の構築で要件クリア。</p>
+            </div>
+            <div class="navy-mid-card">
+              <div class="icon-badge badge-gold" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 10px;">
+                <i class="fa-solid fa-handshake-angle"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 15px; margin-bottom: 4px;">専門家がカスハラ相談に対応</h3>
+              <p class="card-text" style="font-size: 11px;">社会保険労務士が、カスハラに関する相談対応・体制づくりを継続支援。</p>
+            </div>
+            <div class="navy-mid-card">
+              <div class="icon-badge badge-gold" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 10px;">
+                <i class="fa-solid fa-calendar-days"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 15px; margin-bottom: 4px;">6か月以上の継続契約</h3>
+              <p class="card-text" style="font-size: 11px;">顧問的な相談対応契約として、無理なく運用できます。</p>
+            </div>
+            <div class="navy-mid-card">
+              <div class="icon-badge badge-gold" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 10px;">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 15px; margin-bottom: 4px;">対策が実際に前進</h3>
+              <p class="card-text" style="font-size: 11px;">相談窓口の機能が整い、現場の安心と再発防止につながります。</p>
+            </div>
+          </div>
+          <div class="warning-strip-gold">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div>ご注意：③-アの契約は「相談対応」が目的（マニュアル作成のみの契約は対象外）。だからこそ専門家の伴走が安心です。</div>
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド8：スケジュール（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">令和8年度 第1回スケジュール</div>
+            <h2 class="slide-title">申請までの流れと期限</h2>
+            <div class="lead-text" style="margin-bottom: 20px;">
+              事前エントリーは受付2,500件を超えると抽選。先着順ではありませんが、期限を過ぎると申請できません。
+            </div>
+          </div>
+          <div class="step-flow">
+            <div class="step-card step-highlight" style="border: 1px solid rgba(201,126,31,0.15);">
+              <div class="icon-badge badge-gold" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 8px;">
+                <i class="fa-solid fa-pen-to-square"></i>
+              </div>
+              <span class="step-num">STEP 1</span>
+              <h3 class="step-title">事前エントリー</h3>
+              <div class="step-date">6/25 〜 7/9</div>
+              <p class="step-desc">Jグランツで登録<br>(GビズID必須)</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="step-card">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 8px;">
+                <i class="fa-solid fa-envelope-open-text"></i>
+              </div>
+              <span class="step-num">STEP 2</span>
+              <h3 class="step-title">結果通知</h3>
+              <div class="step-date">R8年 8/3 以降</div>
+              <p class="step-desc">登録メールに通知<br>(抽選の場合あり)</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="step-card">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 8px;">
+                <i class="fa-solid fa-file-arrow-up"></i>
+              </div>
+              <span class="step-num">STEP 3</span>
+              <h3 class="step-title">支給申請</h3>
+              <div class="step-date">8月上旬 〜 中旬頃</div>
+              <p class="step-desc">書類一式を<br>Jグランツで提出</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="step-card">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 8px;">
+                <i class="fa-solid fa-money-bill-transfer"></i>
+              </div>
+              <span class="step-num">STEP 4</span>
+              <h3 class="step-title">審査・入金</h3>
+              <div class="step-date">決定まで約6か月</div>
+              <p class="step-desc">請求後に<br>約1か月で振込</p>
+            </div>
+          </div>
+          <div class="warning-strip-gold-light">
+            <i class="fa-solid fa-bolt" style="color: var(--color-gold);"></i>
+            <div><strong>3点セットの準備は「事前エントリーまで」に完了が必要。</strong>早めの着手がカギです。</div>
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド9：当社サービス内容（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">当事務所のサポート</div>
+            <h2 class="slide-title">書類づくりから提出まで、まるごと伴走</h2>
+            <div class="lead-text" style="margin-bottom: 16px;">
+              社会保険労務士・行政書士として、面倒な申請準備をワンストップでお手伝いします。
+            </div>
+          </div>
+          <div class="grid-6card" style="margin-bottom: auto;">
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-clipboard-question"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">ヒアリング</h3>
+              <p class="card-text" style="font-size: 11px;">専用フォームで現状を簡単に確認。御社の状況に合わせて取組を設計します。</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-file-shield"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">マニュアル・基本方針</h3>
+              <p class="card-text" style="font-size: 11px;">必須項目を網羅したマニュアルと基本方針の草案を、業種に合わせて作成。</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-file-signature"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">相談契約（外部人材）</h3>
+              <p class="card-text" style="font-size: 11px;">取組③-アとして、当事務所が外部の相談窓口となる契約をご用意。</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-pen-nib"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">申請書類の作成</h3>
+              <p class="card-text" style="font-size: 11px;">支給申請書・誓約書・事業所一覧など、所定様式を正確に作成。</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">Jグランツ提出サポート</h3>
+              <p class="card-text" style="font-size: 11px;">提出ファイルの整理・指定形式への変換・チェックまで支援。</p>
+            </div>
+            <div class="card" style="padding: 12px 16px;">
+              <div class="icon-badge badge-teal" style="width: 32px; height: 32px; font-size: 14px; margin-bottom: 6px;">
+                <i class="fa-solid fa-list-check"></i>
+              </div>
+              <h3 class="card-title" style="font-size: 14px; margin-bottom: 4px;">要件チェック</h3>
+              <p class="card-text" style="font-size: 11px;">周知状況・契約期間・添付書類など、不備のない申請に整えます。</p>
+            </div>
+          </div>
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド10：料金プラン（明るい） -->
+      <section data-background-color="#F5F7FA">
+        <div class="slide-wrapper bg-light">
+          <div>
+            <div class="kicker">当社の料金プラン</div>
+            <h2 class="slide-title">安心の成功報酬型でご支援</h2>
+            <div class="lead-text" style="margin-bottom: 15px;">
+              申請サポートは成功報酬制。万一受給できなかった場合、サポート報酬はいただきません。
+            </div>
+          </div>
+          
+          <div class="price-top-cards">
+            <div class="price-card price-card-gold">
+              <div class="icon-badge badge-gold" style="width: 48px; height: 48px; font-size: 20px; flex-shrink: 0;">
+                <i class="fa-solid fa-medal"></i>
+              </div>
+              <div class="price-card-body">
+                <span class="price-card-title">申請サポート報酬</span>
+                <span class="price-card-amount">奨励金の <span>20%</span></span>
+                <span class="price-card-sub">＝ 8万円（40万円受給時）｜ 成功報酬型・不採択なら0円</span>
+              </div>
+            </div>
+            <div class="price-card price-card-teal">
+              <div class="icon-badge badge-teal" style="width: 48px; height: 48px; font-size: 20px; flex-shrink: 0;">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+              <div class="price-card-body">
+                <span class="price-card-title">外部相談窓口（取組③-ア）</span>
+                <span class="price-card-amount"><span>月1万円</span> × 6か月</span>
+                <span class="price-card-sub">＝ 計6万円 ｜ 相談業務委託契約（6か月）が取組③の要件に</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-strip">
+            <div class="sim-title">費用シミュレーション（奨励金40万円を受給した場合）</div>
+            <div class="sim-flex">
+              <div class="sim-block">
+                <div class="sim-label">受給する奨励金</div>
+                <div class="sim-value">＋40万円</div>
+              </div>
+              <div class="sim-operator">−</div>
+              <div class="sim-block">
+                <div class="sim-label">申請サポート（20%）</div>
+                <div class="sim-value">−8万円</div>
+              </div>
+              <div class="sim-operator">−</div>
+              <div class="sim-block">
+                <div class="sim-label">相談契約（6か月）</div>
+                <div class="sim-value">−6万円</div>
+              </div>
+              <div class="sim-operator">＝</div>
+              <div class="sim-block sim-block-highlight">
+                <div class="sim-label" style="color: var(--color-gold-light);">実質の手取り</div>
+                <div class="sim-value">約26万円</div>
+              </div>
+            </div>
+          </div>
+          
+          <div style="font-size: 10px; color: var(--color-gray); margin-top: 10px; margin-bottom: auto;">
+            ※ 表示はすべて税別です（別途消費税）。契約内容・期間はご状況に応じて個別にご案内します。
+          </div>
+
+          <div class="slide-footer">
+            <div>東京都 カスハラ防止対策推進事業 企業向け奨励金</div>
+            <div>社会保険労務士法人キャリアデザイン</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- スライド11：お問い合わせ／CTA（ダーク） -->
+      <section data-background-color="#16263F">
+        <div class="slide-wrapper bg-dark">
+          <div>
+            <div class="kicker">まずはお気軽にご相談ください</div>
+            <h2 class="slide-title">カスハラ対策と40万円の活用、私たちがサポートします。</h2>
+            <div class="lead-text" style="margin-bottom: 24px;">
+              対象要件の確認から取組の設計、書類作成、Jグランツ提出まで一貫してご支援します。スケジュールはタイトです。お早めにご連絡ください。
+            </div>
+          </div>
+          
+          <div class="cta-card">
+            <div class="cta-office">社会保険労務士法人キャリアデザイン ／ 行政書士キャリア法務事務所</div>
+            <div class="cta-name">特定社会保険労務士・行政書士　杉山 史和</div>
+            <div class="cta-divider"></div>
+            <div class="cta-contact-flex">
+              <div class="cta-contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <span><strong>055-960-9323</strong></span>
+              </div>
+              <div class="cta-contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span><strong>f.sugiyama@nexio.jp</strong></span>
+              </div>
+              <div class="cta-contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>静岡県三島市大宮町三丁目2番12号</span>
+              </div>
+            </div>
+          </div>
+          
+          <div style="font-size: 11px; color: #8A9EB5; margin-top: auto; margin-bottom: 8px;">
+            東京都「カスタマーハラスメント防止対策推進事業 企業向け奨励金」（令和8年度）／ 実施主体：（公財）東京しごと財団
+          </div>
+          <div class="slide-footer">
+            <div>社会保険労務士法人キャリアデザイン ／ 行政書士キャリア法務事務所</div>
+            <div>TEL 055-960-9323</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- reveal.js & script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      width: 1280,
+      height: 720,
+      margin: 0.05,
+      minScale: 0.2,
+      maxScale: 2.0,
+      
+      hash: true,
+      respondToHashChanges: true,
+      history: true,
+      keyboard: true,
+      overview: true,
+      center: false, // 縦中央寄せを無効にして、CSSでレイアウトを制御する
+      controls: true,
+      progress: true,
+      slideNumber: 'c/t', // ページ番号表示
+      
+      transition: 'slide', // transition style: none/fade/slide/convex/concave/zoom
+      transitionSpeed: 'default',
+    });
+  </script>
+</body>
+</html>
